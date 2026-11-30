@@ -1,11 +1,5 @@
 #: locale=pt
 
-## Hotspot
-
-### URL
-overlay_3B23C8F5_2DCD_D79B_41C4_F7F1324D8A8D.url = //www.youtube.com/embed/STI5uzWj578?v=STI5uzWj578
-overlay_394EAD75_2DC4_6E9B_41B8_14F0BC53C473.url = //www.youtube.com/embed/STI5uzWj578?v=STI5uzWj578
-
 ## Media
 
 ### Audio
